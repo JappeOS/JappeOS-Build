@@ -9,7 +9,7 @@ qemu-system-x86_64 \
   -boot d \
   -bios /usr/share/qemu/OVMF.fd \
   -device virtio-gpu-pci \
-  -display gtk,gl=on \
+  -display sdl,gl=on \
   -vga none \
   -netdev user,id=net0,hostfwd=tcp::2222-:22 \
   -device virtio-net,netdev=net0
